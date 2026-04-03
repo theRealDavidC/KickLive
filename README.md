@@ -47,7 +47,7 @@ GET     /stream/:matchID             HLS stream proxy
 ## Build for multiple platforms
 
 ```bash
-make release
+make release file
 ```
 
 Produces binaries in `./dist/` for Linux, macOS (ARM), and Windows.
